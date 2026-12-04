@@ -8,7 +8,7 @@
 # Key file: ~/code/keys/minimax  (raw token, or KEY=value)
 # Docs: https://platform.minimax.io/docs/api-reference/text-openai-api
 #   BASE:  https://api.minimax.io/v1
-#   MODEL: MiniMax-M3
+#   MODEL: MiniMax-M4
 
 set -euo pipefail
 
@@ -31,7 +31,7 @@ unset _raw
 # Global console api.minimax.io often rejects China-issued keys (2049).
 # api.minimaxi.com is the working OpenAI-compatible endpoint for this key file.
 export LLM_BASE_URL="${LLM_BASE_URL:-https://api.minimaxi.com/v1}"
-export LLM_MODEL="${LLM_MODEL:-MiniMax-M3}"
+export LLM_MODEL="${LLM_MODEL:-MiniMax-M4}"
 export AETHER_LLM_PROPOSE="${AETHER_LLM_PROPOSE:-live}"
 
 echo "env-minimax: LLM_MODEL=$LLM_MODEL LLM_BASE_URL=$LLM_BASE_URL AETHER_LLM_PROPOSE=$AETHER_LLM_PROPOSE key=set"

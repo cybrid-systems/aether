@@ -104,11 +104,11 @@ notes/denseness-report.md
 ### Phase 1–6 (landed — denseness bar met; Phase 5 multi-LLM inside Aether)
 
 **Offline:** `01`–`08`, `10`–`25` via `./scripts/report.sh`.  
-**Live:** `09` MiniMax-M3; Phase 5 multi/concurrent with `AETHER_LLM_PROPOSE=live`.  
+**Live:** `09` MiniMax-M4; Phase 5 multi/concurrent with `AETHER_LLM_PROPOSE=live`.  
 **Overnight:** `./scripts/overnight-mutate.sh` (budget + rate; anomaly log).  
 **Libs:** `aether-min`, `aether-mutate-policy`, `aether-domain`, `aether-propose`,
 `aether-orch`, `aether-region` (+ narrow measure/loop); `lib/sandbox/` for mutate targets.  
-**Key:** `~/code/keys/minimax`; base `https://api.minimaxi.com/v1`; model `MiniMax-M3`.  
+**Key:** `~/code/keys/minimax`; base `https://api.minimaxi.com/v1`; model `MiniMax-M4`.  
 **Host:** Aura #2566–#2570.  
 **CI:** `.github/workflows/denseness.yml` (structure always; suite when Aura binary available).
 

@@ -1,5 +1,5 @@
 ; examples/09-live-minimax/main.aura
-; Live MiniMax-M3 propose edge (aether-domain).
+; Live MiniMax-M4 propose edge (aether-domain).
 ;
 ;   source ./scripts/env-minimax.sh
 ;   ./scripts/run-aura.sh examples/09-live-minimax/main.aura
@@ -11,7 +11,7 @@
 
 (aether:stats-reset!)
 
-(display "=== Aether 09-live-minimax: MiniMax-M3 propose edge ===")
+(display "=== Aether 09-live-minimax: MiniMax-M4 propose edge ===")
 (newline)
 
 (define key (getenv "LLM_API_KEY"))
@@ -112,7 +112,7 @@
              (<= fc 4)
              safe)
       (begin
-        (display "PASS: MiniMax-M3 live propose edge (E>=1; core guarded)")
+        (display "PASS: MiniMax-M4 live propose edge (E>=1; core guarded)")
         (newline)
         (display "RESULT pass example=09-live-minimax live_escapes=1")
         (newline))

@@ -52,7 +52,7 @@ export AURA_PATH="${AURA_PATH:-$AURA_LIB:$AETHER_LIB}"
 export AURA_SANDBOX="${AURA_SANDBOX:-off}"
 export AURA_PIPELINE_STRICT="${AURA_PIPELINE_STRICT:-0}"
 
-# Default MiniMax-M3 credentials from ~/code/keys/minimax when present.
+# Default MiniMax-M4 credentials from ~/code/keys/minimax when present.
 # Offline probes stay rule/stub; live example auto-enables AETHER_LLM_PROPOSE=live.
 _KEY_FILE="${MINIMAX_KEY_FILE:-$HOME/code/keys/minimax}"
 if [[ -z "${LLM_API_KEY:-}" && -f "$_KEY_FILE" ]]; then
@@ -64,7 +64,7 @@ if [[ -z "${LLM_API_KEY:-}" && -f "$_KEY_FILE" ]]; then
   fi
   unset _raw
   export LLM_BASE_URL="${LLM_BASE_URL:-https://api.minimaxi.com/v1}"
-  export LLM_MODEL="${LLM_MODEL:-MiniMax-M3}"
+  export LLM_MODEL="${LLM_MODEL:-MiniMax-M4}"
 fi
 # Only 09 auto-enables live when key present. Phase 5 (20/21/22) stays offline
 # stub/rule unless caller sets AETHER_LLM_PROPOSE=live (or overnight-mutate.sh).
