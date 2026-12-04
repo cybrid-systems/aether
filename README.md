@@ -178,7 +178,7 @@ aether/
 | 06 | Propose-edge \(E\) meter | E | Stub \(E\) isolated from core? |
 | 07 | Proposal schema | E | Invalid never rebinds? |
 | 08 | Wire parse | E | LLM-shaped text → schema → exec? |
-| 09 | Live MiniMax-M3 | E | Real HTTPS propose edge? *(manual)* |
+| 09 | Live MiniMax-M4 | E | Real HTTPS propose edge? *(manual)* |
 | 10 | Long-N N=50 | A B D F | Stress still pure + safety-ok? |
 | 11 | Arbitrated multi | C E | Multi-propose without external queue? |
 | 12 | Parallel + yield | C | Fanout + yield + single mutator? |
@@ -237,7 +237,7 @@ real product surface appears.
 source ./scripts/env-minimax.sh
 ./scripts/run-aura.sh examples/09-live-minimax/main.aura
 AETHER_LLM_PROPOSE=live ./scripts/run-aura.sh examples/20-multi-live-propose/main.aura
-# multi-minute / overnight (budgeted MiniMax-M3):
+# multi-minute / overnight (budgeted MiniMax-M4):
 ./scripts/overnight-mutate.sh
 ```
 
@@ -251,7 +251,7 @@ AETHER_LLM_PROPOSE=live ./scripts/run-aura.sh examples/20-multi-live-propose/mai
 | **06** | Propose-edge **\(E\) metering** (rule / stub) |
 | **07** | **Schema gate** — invalid refuse; bad semantics rollback |
 | **08** | **Wire parse** — prose/garbage/illegal → structured proposal |
-| **09** | **Live MiniMax-M3** propose edge |
+| **09** | **Live MiniMax-M4** propose edge |
 | **10** | **N=50** poison/heal denseness stress |
 | **11** | **Arbitrated** multi-propose (pure Aura) |
 | **12** | **Yield fanout** multi-propose + single executor |

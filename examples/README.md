@@ -42,7 +42,7 @@ Phase 1–3 offline suite includes N=100 soak (`./scripts/report.sh`). Judgment:
 
 | Dir | Claim |
 |-----|--------|
-| `09-live-minimax` | MiniMax-M3 live propose (`source ../scripts/env-minimax.sh`) |
+| `09-live-minimax` | MiniMax-M4 live propose (`source ../scripts/env-minimax.sh`) |
 | `20` / `21` live | `AETHER_LLM_PROPOSE=live` (auto key via `run-aura.sh`) |
 | Overnight | `./scripts/overnight-mutate.sh` (budget + rate) |
 

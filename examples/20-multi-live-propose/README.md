@@ -21,7 +21,7 @@ Default path uses **stub** multi-propose (no network). Each agent bumps
 ## Live (opt-in)
 
 Same topology; each agent calls `aether:propose` with `AETHER_LLM_PROPOSE=live`.
-`run-aura.sh` auto-loads MiniMax-M3 from `~/code/keys/minimax` when present.
+`run-aura.sh` auto-loads MiniMax-M4 from `~/code/keys/minimax` when present.
 
 ```bash
 AETHER_LLM_PROPOSE=live ./scripts/run-aura.sh examples/20-multi-live-propose/main.aura
